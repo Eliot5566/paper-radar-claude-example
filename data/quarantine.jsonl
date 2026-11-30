@@ -43,3 +43,4 @@
 {"id": "arxiv:2611.34049", "failures": 1, "first_failed": "2026-11-26", "last_failed": "2026-11-26", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
 {"id": "arxiv:2611.34703", "failures": 1, "first_failed": "2026-11-26", "last_failed": "2026-11-26", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
 {"id": "arxiv:2611.34777", "failures": 1, "first_failed": "2026-11-26", "last_failed": "2026-11-26", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
+{"id": "arxiv:2611.36945", "failures": 1, "first_failed": "2026-11-30", "last_failed": "2026-11-30", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
