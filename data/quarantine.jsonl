@@ -54,3 +54,7 @@
 {"id": "arxiv:2612.10245", "failures": 1, "first_failed": "2026-12-08", "last_failed": "2026-12-08", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
 {"id": "arxiv:2612.10782", "failures": 1, "first_failed": "2026-12-08", "last_failed": "2026-12-08", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
 {"id": "arxiv:2612.12340", "failures": 1, "first_failed": "2026-12-09", "last_failed": "2026-12-09", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
+{"id": "arxiv:2612.14618", "failures": 1, "first_failed": "2026-12-10", "last_failed": "2026-12-10", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
+{"id": "arxiv:2612.14957", "failures": 1, "first_failed": "2026-12-10", "last_failed": "2026-12-10", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
+{"id": "arxiv:2612.14958", "failures": 1, "first_failed": "2026-12-10", "last_failed": "2026-12-10", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
+{"id": "arxiv:2612.14993", "failures": 1, "first_failed": "2026-12-10", "last_failed": "2026-12-10", "last_reason": "Malformed Claude response: 'i_agent_eval' noul must be a number in [0, 1]"}
